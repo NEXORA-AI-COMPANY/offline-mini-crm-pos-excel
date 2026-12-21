@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'>
+<title>Кофейня на вынос: продажи и прибыль</title>
+<style>
+body{font-family:sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:20px;overflow-x:hidden;}
+.container{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px;}
+.card{background:white;padding:20px;border-radius:8px;box-shadow:0 2px 4px rgba(0,0,0,0.05);}
+h2{margin-top:0;color:#2563eb;font-size:1.2rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;}
+.stat-box{text-align:center;padding:15px;background:#f1f5f9;border-radius:6px;}
+.stat-val{font-size:1.5rem;font-weight:bold;margin:5px 0;}
+.form-group{margin-bottom:10px;display:flex;flex-direction:column;gap:5px;}
+input{padding:8px;border:1px solid #cbd5e1;border-radius:4px;width:100%;}
+.btn{padding:10px 15px;border:none;border-radius:4px;cursor:pointer;font-weight:bold;margin-right:10px;}
+.btn-primary{background:#2563eb;color:white;}
+.btn-success{background:#16a34a;color:white;}
+.btn-danger{background:#dc2626;color:white;}
+.table-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:0.9rem;}
+th,td{padding:8px;border-bottom:1px solid #e2e8f0;}
+th{background:#f8fafc;color:#475569;}
+.badge{display:inline-block;padding:2px 6px;border-radius:3px;font-size:0.75rem;}
+.badge-income{background:#dcfce7;color:#166534;}
+.badge-expense{background:#fee2e2;color:#991b1b;}
+@media(max-width:768px){.grid{grid-template-columns:1fr}.card{padding:15px}}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1>Кофейня на вынос</h1>
+<div class='card'>
+<div class='grid'>
+<div class='stat-box'><div class='stat-val' id='totalSales'>0 ₽</div><div>Выручка</div></div>
+<div class='stat-box'><div class='stat-val' id='totalExpenses'>0 ₽</div><div>Расходы</div></div>
+<div class='stat-box'><div class='stat-val' id='netProfit'>0 ₽</div><div>Чистая прибыль</div></div>
+</div>
+</div>
+<div class='card'>
+<h2>Новая запись</h2>
+<form id='transactionForm'>
+<div class='form-group'><label for='type'>Тип</label><select id='type' name='type' required><option value='income'>Продажа</option><option value='expense'>Расход</option></select></div>
+<div class='form-group'><label for='category'>Категория</label><input type='text' id='category' name='category' placeholder='Напиток, Зерно...'></div>
+<div class='form-group'><label for='amount'>Сумма (₽)</label><input type='number' id='amount' name='amount' min='1' step='0.01' required></div>
+<button type='submit' class='btn btn-primary'>Добавить запись</button>
+</form>
+</div>
+<div class='card'>
+<h2>История операций</h2>
+<div class='table-wrap'>
+<table id='historyTable'>
+<thead><tr><th>Дата</th><th>Тип</th><th>Категория</th><th>Сумма</th></tr></thead>
+<tbody id='tableBody'></tbody>
+</table>
+</div>
+<div style='margin-top:15px;display:flex;gap:10px;'>
+<button onclick='exportData()' class='btn btn-success'>Экспорт Excel CSV</button>
+<button onclick='resetData()' class='btn btn-danger'>Сбросить всё</button>
+</div>
+</div>
+<div class='card'>
+<h2>Помощь</h2>
+<p>Добавляйте продажи напитков и расходы на ингредиенты. Система автоматически считает прибыль.</p>
+</div>
+</div>
+<script>
+let data = JSON.parse(localStorage.getItem('cafeData')) || [];
+
+function saveData() {
+try {localStorage.setItem('cafeData', JSON.stringify(data));} catch(e) {}
+}
+
+function formatMoney(val) {return val.toLocaleString('ru-RU', {style:'currency',currency:'RUB'});}
+
+function renderStats() {
+const income = data.filter(i=>i.type==='income').reduce((a,b)=>a+b.amount,0);
+const expense = data.filter(e=>e.type==='expense').reduce((a,b)=>a+b.amount,0);
+const profit = income - expense;
+document.getElementById('totalSales').textContent = formatMoney(income);
+document.getElementById('totalExpenses').textContent = formatMoney(expense);
+document.getElementById('netProfit').textContent = formatMoney(profit);
+}
+
+function renderTable() {
+const tbody = document.getElementById('tableBody');
+tbody.innerHTML = '';
+data.slice().reverse().forEach(item => {
+const tr = document.createElement('tr');
+const badgeClass = item.type === 'income' ? 'badge-income' : 'badge-expense';
+const badgeText = item.type === 'income' ? 'Продажа' : 'Расход';
+const sign = item.type === 'expense' ? '-' : '+';
+tr.innerHTML = `<td>${new Date(item.date).toLocaleDateString()}</td><td class='badge ${badgeClass}'>${badgeText}</td><td>${item.category}</td><td>${sign}${formatMoney(item.amount)}</td>`;
+tbody.appendChild(tr);
+});
+}
+
+function addTransaction(e) {
+e.preventDefault();
+const form = e.target;
+const type = form.type.value;
+const category = form.category.value.trim() || 'Общее';
+const amount = parseFloat(form.amount.value);
+if(!amount || amount <= 0) return alert('Введите корректную сумму');
+const transaction = {date: new Date().toISOString(), type, category, amount};
+data.push(transaction);
+saveData();
+form.reset();
+renderStats();
+renderTable();
+}
+
+function exportData() {
+const headers = ['Дата', 'Тип', 'Категория', 'Сумма'];
+const rows = data.map(item => [new Date(item.date).toLocaleDateString(), item.type, item.category, item.amount]);
+const esc = v => '"' + String(v ?? '').replace(/"/g,'""') + '"';
+const lines = ['sep=;', headers.map(esc).join(';'), ...rows.map(r => r.map(esc).join(';'))];
+const blob = new Blob(['\uFEFF' + lines.join('\r\n')], {type: 'text/csv;charset=utf-8;'});
+const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'cafe_data.csv'; a.click();
+}
+
+function resetData() {
+if(confirm('Удалить всю историю?')) {data = []; saveData(); renderStats(); renderTable();}
+}
+
+document.getElementById('transactionForm').addEventListener('submit', addTransaction);
+renderStats();
+renderTable();
+</script>
+</body>
+</html>
