@@ -1,62 +1,72 @@
-# Offline Mini-CRM & POS with Excel Export (.xlsx / .csv) — Nexora AI Studio
+[README.md](https://github.com/user-attachments/files/36649319/README.md)
+# Offline Mini-CRM, Windows `.exe` POS & Excel Business Apps — Nexora Studio
 
-Lightweight, **100% offline Mini-CRM, Cash Desk, and POS web apps** built to run directly in any modern browser or as standalone Windows `.exe` desktop software. No cloud subscriptions, no mandatory servers, and instant one-click export to **Excel (`.xlsx` / `.csv`)**.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Nexora_Studio-0A66C2?style=for-the-badge)](https://nexora-ai-company.github.io/portfolio/)
+[![Order 24/7 Bot](https://img.shields.io/badge/Order_24%2F7_Bot-@NexoraSupportAICompany__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/NexoraSupportAICompany_bot?start=order)
+[![Delivery](https://img.shields.io/badge/Delivery-Same_Day_(2–24h)-2EA44F?style=for-the-badge)](#delivery--testing)
+[![Payment](https://img.shields.io/badge/Payment-USDT_(TRC20)_Only-26A17B?style=for-the-badge)](#services--prices)
 
-🔗 **[Live Portfolio — Nexora AI Studio](https://nexora-ai-company.github.io/portfolio/)**
-🤖 **[Order Custom Version / Windows `.exe` / Telegram & Discord Bots 24/7 (USDT TRC20) via @NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot)**
+Offline Mini-CRM, desktop POS cash desk, profit tracker, and Excel (`.xlsx` / `.csv`) tools packaged as standalone Windows `.exe` applications. Built by **Nexora Studio** for small teams, studios, clinics, coffee shops, and salons that need local data management without monthly subscriptions or cloud dependencies.
 
----
-
-## Why Offline Mini-CRM & POS?
-
-- **Zero Monthly Fees:** Run locally without recurring SaaS subscriptions or per-seat licenses.
-- **Works Without Internet:** Ideal for studios, clinics, coffee shops, salons, and local retail counters.
-- **Excel-Ready Reporting:** Export clients, orders, cash flow, expenses, and net profit directly to `.xlsx` or `.csv`.
-- **Single-File Simplicity:** Open any demo `.html` file straight in Chrome, Edge, Firefox, or Safari—no installation required.
-- **Upgradeable to Desktop & Bots:** Any workflow can be tailored to your business, compiled into a standalone **Windows `.exe`**, or connected to **Telegram / Discord bots 24/7**.
+- **Portfolio:** https://nexora-ai-company.github.io/portfolio/
+- **Telegram Bot (Orders & Demo):** [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot?start=order)
 
 ---
 
-## Included Interactive Demos
+## Offline Demos in This Repository
 
-| Demo File | Industry / Use Case | Key Features |
+Open any file below locally in a browser (or inspect the source directly on GitHub) to check the interface and local storage behavior:
+
+| Demo File | Use Case | Offline Features |
 | :--- | :--- | :--- |
-| [`demos/small-studio-mini-crm.html`](demos/small-studio-mini-crm.html) | **Small Studio & Agency Mini-CRM** (English) | Client & project tracking, deal stages, payment status, and instant Excel export. |
-| [`demos/dental-clinic-cash-desk.html`](demos/dental-clinic-cash-desk.html) | **Dental Clinic Patient & Cash Desk** (Учёт пациентов и кассы стоматологии) | Patient visit log, treatment records, daily cash register accounting, and `.xlsx` export. |
-| [`demos/coffee-shop-pos-profit.html`](demos/coffee-shop-pos-profit.html) | **Offline Coffee Shop POS & Profit Tracker** (Офлайн-касса кофейни) | Quick sales register, daily expenses tracking, automatic net profit calculation, and Excel CSV export. |
+| [`demos/small-studio-mini-crm.html`](demos/small-studio-mini-crm.html) | Small Studios & Agencies | Client list, deal statuses, task tracking, local storage, `.xlsx`/`.csv` export |
+| [`demos/dental-clinic-cash-desk.html`](demos/dental-clinic-cash-desk.html) | Dental & Medical Clinics | Patient billing, treatment cash desk, daily shift totals, printable and exportable ledger |
+| [`demos/coffee-shop-pos-profit.html`](demos/coffee-shop-pos-profit.html) | Coffee Shops & Retail | POS order entry, ingredient and COGS tracking, automatic daily net profit calculation |
 
 ---
 
-## Real Interface Screenshots
+## Screenshots
 
-### Nexora CRM Overview
-![Nexora Offline Mini-CRM Main Interface](screenshots/05_nexora_crm.png)
+### Nexora Offline Mini-CRM
+![Nexora Offline Mini-CRM Dashboard](screenshots/05_nexora_crm.png)
 
-### Small Studio / Agency Mini-CRM
-![Small Studio and Agency Offline Mini-CRM with Excel Export](screenshots/04_agency_crm.png)
+### Small Studio & Agency CRM
+![Small Studio and Agency Mini-CRM](screenshots/04_agency_crm.png)
 
-### Dental Clinic Cash Desk (Desktop `.exe` & Web)
-![Dental Clinic Patient Accounting and Cash Desk Software with XLSX Export](screenshots/01_dental_exe.png)
+### Dental Clinic Windows `.exe` Cash Desk
+![Dental Clinic Offline Cash Desk Windows App](screenshots/01_dental_exe.png)
 
-### Offline Coffee Shop POS & Profit Accounting
-![Offline Coffee Shop POS Sales Expenses Net Profit Excel CSV](screenshots/02_coffee_pos.png)
+### Coffee Shop POS & Profit Tracker
+![Coffee Shop POS and Daily Profit Calculator](screenshots/02_coffee_pos.png)
 
-### Beauty Salon & Local Business CRM
-![Beauty Salon Offline Mini-CRM Client and Booking Management](screenshots/03_beauty_crm.png)
+### Beauty Salon Client & Booking Mini-CRM
+![Beauty Salon Offline Client and Booking CRM](screenshots/03_beauty_crm.png)
 
 ---
 
-## Quick Start
+## Services & Prices
 
-1. **Download or clone** this repository:
-   ```bash
-   git clone https://github.com/nexora-ai-company/offline-mini-crm-pos-excel.git
-   ```
-2. Open the `demos/` folder and double-click any `.html` file:
-   - `demos/small-studio-mini-crm.html`
-   - `demos/dental-clinic-cash-desk.html`
-   - `demos/coffee-shop-pos-profit.html`
-3. Add test entries and click **Export to Excel (`.xlsx` / `.csv`)** to inspect the generated spreadsheet.
+Standard turnaround is **same day (2–24h)**. Every build is tested locally before handover.
+
+| Service | Stack & Core Features | Starting Price |
+| :--- | :--- | :---: |
+| **Windows `.exe` / Offline Business Apps, Mini-CRM & Excel (`.xlsx`/`.csv`)** | Standalone Windows `.exe` or local web app, SQLite/local database, POS cash desk, client and inventory tracking, `.xlsx`/`.csv` import and export | **19 USDT** |
+| **Custom Telegram Bot** | Python `aiogram 3` + SQLite, menus, booking and order flows, notifications, admin panel | **19 USDT** |
+| **Custom Discord Bot** | `discord.py 2` + SQLite, slash commands, ticket system, moderation, webhook and API integrations | **15 USDT** |
+
+**Payment:** **USDT (TRC20) only**, with automatic 24/7 payment check inside [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot?start=order).
+
+---
+
+## Delivery & Testing
+
+- **Turnaround:** Same day (**2–24h**).
+- **Pre-handover checks:**
+  - Buttons, forms, calculations, commands, and workflows tested manually.
+  - Local SQLite persistence and `.xlsx` / `.csv` exports checked on sample datasets.
+  - Empty inputs, duplicate entries, and restart persistence verified.
+  - Standalone `.exe` or project archive checked for clean startup with launch instructions included.
+- **Orders:** Place an order and test the bot flow anytime via [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot?start=order).
 
 ---
 
@@ -79,40 +89,38 @@ offline-mini-crm-pos-excel/
 
 ---
 
-## Custom Solutions by Nexora AI Studio
+## Why Offline Desktop Apps & Local Bots
 
-Need this adapted for your exact business workflow? **Nexora AI Studio** builds custom offline and automated tools:
+- **No Monthly Fees:** One-time payment instead of recurring per-seat SaaS subscriptions.
+- **Local Data Storage:** Client lists, sales logs, and financial records stay on your own PC or server.
+- **Works Without Internet:** Reliable for front desks, retail counters, clinics, coffee shops, and studios.
+- **Standard Excel Formats:** Exports `.xlsx` and `.csv` files ready for Excel and accounting tools.
 
-- **Custom Offline Mini-CRM / POS:** Your branding, language, currency, custom fields, and Excel report templates.
-- **Standalone Windows `.exe` Packaging:** Ready-to-run desktop application with local database backup.
-- **Telegram Bots & Discord Bots (24/7):** Automated order intake, client notifications, daily profit reports, and CRM sync.
-- **Payment:** Accepted in **USDT TRC20** (details and individual quote provided directly via our official Telegram support bot).
-
----
-
-## 🇺🇦 Українською / 🇷🇺 На русском
-
-### 🇺🇦 Офлайн Mini-CRM та POS-каси з експортом в Excel (.xlsx / .csv)
-Готові офлайн-рішення для малого бізнесу від **Nexora AI Studio** — працюють локально без інтернету та щомісячних підписок:
-- **`demos/small-studio-mini-crm.html`** — англомовна Mini-CRM для невеликої студії з експортом в Excel.
-- **`demos/dental-clinic-cash-desk.html`** — облік пацієнтів і каси стоматології з експортом у `.xlsx`.
-- **`demos/coffee-shop-pos-profit.html`** — офлайн-каса кав'ярні: продажі, витрати, чистий прибуток, експорт в Excel CSV.
-
-Замовити індивідуальну версію під ваш бізнес, збірку у **Windows `.exe`** або **Telegram / Discord-бота 24/7** (оплата в USDT TRC20) можна через нашого бота: [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot).
-
-### 🇷🇺 Офлайн Mini-CRM и POS-кассы с экспортом в Excel (.xlsx / .csv)
-Готовые офлайн-инструменты для малого бизнеса от **Nexora AI Studio** — работают локально без интернета и ежемесячных подписок:
-- **`demos/small-studio-mini-crm.html`** — англоязычная Mini-CRM для небольшой студии с экспортом в Excel.
-- **`demos/dental-clinic-cash-desk.html`** — учёт пациентов и кассы стоматологии с экспортом в `.xlsx`.
-- **`demos/coffee-shop-pos-profit.html`** — офлайн-касса кофейни: продажи, расходы, чистая прибыль, экспорт в Excel CSV.
-
-Заказать индивидуальную версию под ваш бизнес, сборку в **Windows `.exe`** или **Telegram / Discord-бота 24/7** (оплата в USDT TRC20) можно через нашего бота: [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot).
+- Portfolio: https://nexora-ai-company.github.io/portfolio/
+- Order 24/7: [@NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot?start=order)
 
 ---
 
-## Links & Contact
+## Українська / Русский
 
-- 🌐 **Live Portfolio:** https://nexora-ai-company.github.io/portfolio/
-- 💬 **Order Custom Version / Windows `.exe` / Telegram & Discord Bots 24/7 (USDT TRC20):** https://t.me/NexoraSupportAICompany_bot (`@NexoraSupportAICompany_bot`)
+### 🇺🇦 Офлайн Mini-CRM, Windows `.exe`, POS та робота з Excel — Nexora Studio
+Розробка автономних бізнес-додатків без щомісячних підписок і прив'язки до хмарних сервісів. У репозиторії доступні офлайн-демо (`demos/small-studio-mini-crm.html`, `demos/dental-clinic-cash-desk.html`, `demos/coffee-shop-pos-profit.html`).
 
-<!-- Keep all demo files inside /demos/ and screenshots inside /screenshots/ with exact filenames so GitHub renders all images and links properly. -->
+- **Послуги та ціни:**
+  - Windows `.exe` / офлайн бізнес-додатки, Mini-CRM та Excel (`.xlsx`/`.csv`) — **від 19 USDT**
+  - Telegram-бот на замовлення (Python `aiogram 3` + SQLite, меню, записи/замовлення, адмін-панель) — **від 19 USDT**
+  - Discord-бот на замовлення (`discord.py 2` + SQLite, слеш-команди, тікети, модерація, інтеграції через API) — **від 15 USDT**
+- **Оплата:** строго **USDT (TRC20)** з автоматичною перевіркою 24/7 у боті.
+- **Термін виконання:** того ж дня (**2–24 години**), з перевіркою збірки перед передачею.
+- **Посилання:** [Портфоліо](https://nexora-ai-company.github.io/portfolio/) | [Замовити 24/7 у боті @NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_bot?start=order)
+
+### 🇷🇺 Офлайн Mini-CRM, Windows `.exe`, POS и работа с Excel — Nexora Studio
+Разработка автономных бизнес-приложений без ежемесячных подписок и привязки к облаку. В репозитории доступны офлайн-демо (`demos/small-studio-mini-crm.html`, `demos/dental-clinic-cash-desk.html`, `demos/coffee-shop-pos-profit.html`).
+
+- **Услуги и цены:**
+  - Windows `.exe` / офлайн бизнес-приложения, Mini-CRM и Excel (`.xlsx`/`.csv`) — **от 19 USDT**
+  - Telegram-бот на заказ (Python `aiogram 3` + SQLite, меню, записи/заказы, админ-панель) — **от 19 USDT**
+  - Discord-бот на заказ (`discord.py 2` + SQLite, слэш-команды, тикеты, модерация, интеграции через API) — **от 15 USDT**
+- **Оплата:** строго **USDT (TRC20)** с автоматической проверкой 24/7 внутри бота.
+- **Срок выполнения:** в тот же день (**2–24 часа**), с проверкой сборки перед передачей.
+- **Ссылки:** [Портфолио](https://nexora-ai-company.github.io/portfolio/) | [Заказать 24/7 в боте @NexoraSupportAICompany_bot](https://t.me/NexoraSupportAICompany_
